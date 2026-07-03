@@ -1,0 +1,6 @@
+{
+  "name": "Kalkulator Sederhana",
+  "description": "Aplikasi kalkulator sederhana yang intuitif dengan desain tombol bershadow 3D yang elegan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
